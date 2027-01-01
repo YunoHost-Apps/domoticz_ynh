@@ -5,7 +5,7 @@ name = "Domoticz"
 description.en = "Lightweight Home Automation System"
 description.fr = "Système domotique léger"
 
-version = "2026.4~ynh1"
+version = "2027.1~ynh1"
 
 maintainers = ["Krakinou"]
 
@@ -54,12 +54,12 @@ ram.runtime = "50M"
 
 [resources]
         [resources.sources.main]
-        arm64.url = "https://github.com/domoticz/domoticz/releases/download/2026.4/domoticz_linux_aarch64.tgz"
-        arm64.sha256 = "c7bffff723f2b0c81fcebfd803dfb61ebcf6db06442e93ae36085f2e83f25184"
-        armhf.url = "https://github.com/domoticz/domoticz/releases/download/2026.4/domoticz_linux_armv7l.tgz"
-        armhf.sha256 = "05466603589009bc2d864d2ee94b477ebedd415883a0ac48cc654b8ddc688d9e"
-        amd64.url = "https://github.com/domoticz/domoticz/releases/download/2026.4/domoticz_linux_x86_64.tgz"
-        amd64.sha256 = "47b110bb028d3fa5e15dd107965687a2d020159bc821be5920602e69e5328acc"
+        arm64.url = "https://github.com/domoticz/domoticz/releases/download/2027.1/domoticz_linux_aarch64.tgz"
+        arm64.sha256 = "2c6954b1a04801333b717be6132b0188e81a52619ecf88fcae0c80d2e39ce9c7"
+        armhf.url = "https://github.com/domoticz/domoticz/releases/download/2027.1/domoticz_linux_armv7l.tgz"
+        armhf.sha256 = "03482a34b13d076fb6abc89c3239c1b354ef6a1acef2b43bc9777a945063bf2e"
+        amd64.url = "https://github.com/domoticz/domoticz/releases/download/2027.1/domoticz_linux_x86_64.tgz"
+        amd64.sha256 = "f0ba4c229a0947d21e094c2f160eee0cdd6ea88ce043e0fd3e5ceb57fd852b03"
         format="tar.gz"
         in_subdir=false
         extract=true
